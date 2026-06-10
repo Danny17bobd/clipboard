@@ -1,0 +1,319 @@
+body{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+}
+.img{
+    background-position: top;
+    background-size: 100% 100%;
+    background-repeat: no-repeat no-repeat;
+    width: 100%;
+    min-width: 100%;
+    height: 180px;
+    position: relative;
+    z-index: -1;
+}
+.logos{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 50px;
+    z-index: 1;
+}
+h1{
+    position: absolute;
+    top: 100px;
+    color: hsl(210, 10%, 33%);
+}
+p{
+    text-align: center;
+    margin: 0;
+    color: hsl(201, 11%, 66%);
+    width: 50%;
+}
+.button{
+    margin: 40px auto;
+}
+button{
+    padding: 15px;
+    width: 200px;
+    border-radius: 25px;
+    border: none;
+    color: whitesmoke;
+    margin: 10px 10px;
+    box-shadow: 0px 10px 10px hsl(201, 11%, 66%);
+    cursor: pointer;
+}
+.first{
+    background-color: hsl(233, 100%, 69%);
+}
+.second{
+    background-color: hsl(171, 66%, 44%);
+}
+h2{
+    color: hsl(210, 10%, 33%);
+}
+.board{
+    margin: 40px auto;
+    display: flex;
+    flex-direction: row;
+    width: 100%
+}
+.computer{
+    width: 50%;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    align-items: center;
+    margin: 30px 0 10px 40px;
+    justify-content: flex-start;
+    padding: 10px 30px;
+    text-align: left;
+}
+h3{
+    margin: 5px 0;
+    color: hsl(210, 10%, 33%);
+    text-align: left;
+}
+.right span{
+    display: flex;
+    flex-direction: column;
+    margin: 20px 0;
+    justify-content: flex-start;
+}
+span p{
+    text-align: left;
+    width: 100%;
+}
+.device{
+    width: 60%;
+    margin: 40px auto;
+}
+.end{
+    display: flex;
+    flex-direction: row;
+    margin: 30px 0
+}
+.item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.item p{
+    width: 80%;
+}
+.image-row{
+    display: flex;
+    flex-direction: row;
+    width: 100%;   
+    display: flex;
+    justify-content: space-between;
+}
+.image-row img{
+    margin: 30px 0px 30px 0;
+    width: 120px;
+    height: 40px;
+}
+footer{
+    margin: 50px 0 0;
+    background-color: hsla(201, 11%, 66%, 10%);
+    width: 100%;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.logo{
+    width: 50px;
+    height: 50px;
+}
+footer span{
+    display: flex;
+    flex-direction: column;
+    margin: 0 20px;
+    justify-content: space-between;
+    
+}
+footer img{
+    width: 30px;
+    height: 30px;
+    margin: 0 10px;
+    align-self: center;
+}
+@media(max-width: 500px){
+    body{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .container{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin: 0 auto;
+        align-items: center;
+        justify-content: center;
+    }
+    .img{
+        background-position: top;
+        background-size: cover;
+        background-repeat: no-repeat no-repeat;
+        width: 100%;
+        height: 180px;
+        position: relative;
+        z-index: -1;
+    }
+    .logos{
+        width: 80px;
+        height: 80px;
+        position: absolute;
+        top: 50px;
+        z-index: 1;
+    }
+    h1{
+        position: absolute;
+        top: 120px;
+        color: hsl(210, 10%, 33%);
+        width: 100%;
+        text-align: center;
+        margin: 10px 0;
+    }
+    p{
+        text-align: center;
+        margin: 20px 0;
+        color: hsl(201, 11%, 66%);
+        width: 100%;
+    }
+    .button{
+        margin: 40px auto;
+        display: flex;
+        flex-direction: column;
+    }
+    button{
+        padding: 15px;
+        width: 200px;
+        border-radius: 25px;
+        border: none;
+        color: whitesmoke;
+        margin: 10px 0;
+        box-shadow: 0px 10px 10px hsl(201, 11%, 66%);
+        
+    }
+    .first{
+        background-color: hsl(233, 100%, 69%);
+    }
+    .second{
+        background-color: hsl(171, 66%, 44%);
+    }
+    h2{
+        color: hsl(210, 10%, 33%);
+        text-align: center;
+    }
+    .board{
+        margin: 40px auto;
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        align-items: center;
+    }
+    .computer{
+        width: 100%;
+    }
+    .right{
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        align-items: center;
+        margin: 30px 0 10px 0px;
+        justify-content: flex-start;
+        padding: 10px 30px;
+        text-align: center;
+    }
+    h3{
+        margin: 5px 0;
+        color: hsl(210, 10%, 33%);
+        text-align: center;
+    }
+    .right span{
+        display: flex;
+        flex-direction: column;
+        margin: 20px 0;
+        justify-content: flex-start;
+    }
+    span p{
+        text-align: center;
+        width: 100%;
+    }
+    .device{
+        width: 90%;
+        margin: 40px auto;
+    }
+    .end{
+        display: flex;
+        flex-direction: column;
+        margin: 30px 0
+    }
+    .item{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    .item p{
+        width: 100%;
+    }
+    .image-row{
+        display: flex;
+        flex-direction: column;
+        width: 100%;   
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .image-row img{
+        margin: 30px 0px 30px 0;
+        width: 120px;
+        height: 40px;
+    }
+    footer{
+        margin: 50px 0 0;
+        background-color: hsla(201, 11%, 66%, 10%);
+        width: 100%;
+        padding: 40px 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .logo{
+        width: 50px;
+        height: 50px;
+    }
+    footer span{
+        display: flex;
+        flex-direction: column;
+        margin: 0 20px;
+        justify-content: space-between;
+        
+    }
+    footer img{
+        width: 30px;
+        height: 30px;
+        margin: 10px 20px;
+    }
+    footer div{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+}
